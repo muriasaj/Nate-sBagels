@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Nate's Bagels">
+    <meta name="author" content="Ashley Murias">
+    <title>Nate's Bagels</title>
+
+    <link rel="icon" type="image/jpg" href="images/icon.jpg">
+
+    <!-- Bootstrap v5.3.7 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <!-- Custom CSS -->
+    <link href="custom.css" rel="stylesheet">
+</head>
+
+<body id="page-top">
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-light bg-yellow fixed-top" id="mainNav">
+    <div class="container px-3">
+        <a class="navbar-brand" href="#page-top">
+            <img src="images/logo.png" alt="Nate's Bagels logo" class="img-fluid" style="height: 60px;">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+            aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            <img src="images/icon.png" alt="menu icon" width="30">
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#about" id="aboutDropdown" role="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        Story
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+                        <li><a class="dropdown-item" href="https://order.toasttab.com/online/natesbagels" target="_blank">Order</a></li>
+                        <li><a class="dropdown-item" href="https://www.instagram.com/natesbagels/" target="_blank">Instagram</a></li>
+                        <li><a class="dropdown-item" href="https://www.natesbagelsrva.com/catering" target="_blank">Cater</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="#bagel1">Jersey Turnpike</a></li>
+                <li class="nav-item"><a class="nav-link" href="#bagel2">The Glamper</a></li>
+                <li class="nav-item"><a class="nav-link" href="#bagel3">Lox w/ the Works</a></li>
+                <li class="nav-item"><a class="nav-link" href="#bagel4">TBC</a></li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Carousel -->
+<div class="bg-cream">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+
+                <div id="featured" class="carousel slide" data-bs-ride="carousel">
+
+                    <!-- Indicators -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#featured" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#featured" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#featured" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#featured" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    </div>
+
+                    <!-- Carousel Inner -->
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img class="d-block w-100" src="images/bagel1.jpg" alt="Bagel 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img class="d-block w-100" src="images/bagel2.jpg" alt="Bagel 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img class="d-block w-100" src="images/bagel3.jpg" alt="Bagel 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img class="d-block w-100" src="images/bagel4.jpg" alt="Bagel 4">
+                        </div>
+                    </div>
+
+                    <!-- Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#featured" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#featured" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- About Section -->
+<section id="about">
+    <div class="container px-4">
+        <div class="row gx-4 justify-content-center">
+            <div class="col-lg-8">
+                <h2>About</h2>
+                <p class="lead">
+                    At Nate’s Bagels, the team has been crafting kettle-boiled, stone-baked bagels on the corner of W. Cary Street in Richmond’s Fan District. Nate’s mission is simple: honor the classics, elevate the craft, and create a bagel that reflects the character and complexity of Richmond itself. On our site, we highlight Nate’s Bagels not only for their quality, but for the stories, people, and traditions behind every bite.
+                </p>
+                <div class="text-center mt-3">
+                    <a class="btn btn-lg btn-light" href="https://order.toasttab.com/online/natesbagels" target="_blank">Order!</a>
+                </div>
+
+                <div class="row g-3 mt-4">
+                    <div class="col-6 col-md-4">
+                        <img src="images/pop1.jpg" class="img-fluid rounded shadow-sm gallery-image"
+                            data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-image="images/pop1.jpg" alt="Popular item 1">
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <img src="images/pop2.jpg" class="img-fluid rounded shadow-sm gallery-image"
+                            data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-image="images/pop2.jpg" alt="Popular item 2">
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <img src="images/pop3.jpg" class="img-fluid rounded shadow-sm gallery-image"
+                            data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-image="images/pop3.jpg" alt="Popular item 3">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Bagel 1 -->
+<section class="bg-cream" id="bagel1">
+    <div class="container px-4">
+        <div class="row gx-4 align-items-center">
+            <div class="col-lg-8">
+                <h2>Jersey Turnpike</h2>
+                <p class="lead">
+                    The Jersey Turnpike from Nate's Bagels is a breakfast sandwich that feels like a little tribute to classic New Jersey deli-style mornings and it does it right. It comes loaded with Taylor pork roll, a fried egg, American cheese, and a hit of salt, pepper, and ketchup all tucked inside your choice of bagel (or challah roll). Biting into it, you get the salty savory richness of the pork roll balanced by the creamy melt of the cheese and the soft, chewy warmth of a freshly baked bagel. The egg gives a nice, classic breakfast foundation hearty enough to feel like comfort food, but not so heavy that it overwhelms. If you like breakfast sandwiches that lean a little retro a bit gritty, a bit indulgent this one hits the spot. It’s got personality, nostalgia, and a satisfying punch of flavor that’s more than the sum of its parts.
+
+                </p>
+            </div>
+            <div class="col-lg-4 text-center text-lg-end">
+                <img src="images/jt.jpg" alt="Jersey Turnpike sandwich" class="img-fluid dubai-img">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Bagel 2 -->
+<section id="bagel2">
+    <div class="container px-4">
+        <div class="row gx-4 align-items-center">
+            <div class="col-lg-8">
+                <h2>The Glamper</h2>
+                <p class="lead">
+                    The Glamper from Nate's Bagels is the kind of breakfast sandwich that feels kind of fresh and elevated, a nice change up from the classic bacon egg cheese grind. It comes with two eggs, wilted spinach & arugula, crumbly feta, and a herbed aioli, all tucked into your choice of a bagel (or challah roll). From the first bite, the eggs give you that warm, satisfying breakfast foundation. Then the greens add a soft, leafy texture wilted enough to be tender rather than crunchy and bring a fresh, slightly bitter balance. The feta gives a salty tang and creamy punch, contrasting beautifully with the bright, herb forward aioli, which ties all the flavors together. Overall, The Glamper delivers what feels like a lighter, slightly more refined breakfast sandwich: savory and satisfying, but with a freshness that keeps it from feeling heavy. It’s a great pick if you want something tasty and comforting, but with a bit of a twist beyond the standard egg-and-cheese fare.
+
+                </p>
+            </div>
+            <div class="col-lg-4 text-center text-lg-end">
+                <img src="images/glamp.jpg" alt="The Glamper sandwich" class="img-fluid monster-img">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Bagel 3 -->
+<section class="bg-cream" id="bagel3">
+    <div class="container px-4">
+        <div class="row gx-4 align-items-center">
+            <div class="col-lg-8">
+                <h2>Lox w/ the Works</h2>
+                <p class="lead">
+                   The Lox w/ the Works from Nate's Bagels is a standout if you’re into that classic bagel and smoked-salmon vibe but done right. On your choice of bagel (or challah roll), they pile on silky, brined-salmon lox, a generous schmear of cream cheese, and then layer fresh, punchy toppings: bright tomato, sharp red onion, and briny capers. It’s a sandwich that immediately feels more elevated than your average breakfast. The richness of the lox and cream cheese is lightened by the tomato’s juiciness, the onion’s bite, and that salty-tangy hit from the capers. There’s a refreshing balance between creamy, smoky, salty, and fresh in every bite. If you love lox bagels, this one delivers more than just “bagel and fish,” it’s a full-on flavor layering. For a lighter, flavorful start to the day (or a not-so-heavy lunch), Lox w/ the Works is a top-tier pick.
+
+                </p>
+            </div>
+
+            <div class="col-lg-4 text-center text-lg-end">
+                <img src="images/lox.jpg" alt="Lox with the Works" class="img-fluid pink-img">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Bagel 4 -->
+<section id="bagel4">
+    <div class="container px-4">
+        <div class="row gx-4 align-items-center">
+            <div class="col-lg-8">
+                <h2>TBC</h2>
+                <p class="lead">
+                    TBC is a simple but satisfying sandwich that brings together savory, smoky, and creamy in a way that hits a certain comfort-food sweet spot. It features turkey and bacon for protein and a hearty bite, topped with smooth, mild Havarti cheese, a mellow, creamy cheese that complements the meats without overpowering them. The sandwich is finished with a house “herbed aioli,” which adds a subtle herby richness and a little extra moisture so the sandwich doesn’t feel dry. All that gets tucked into your choice of a bagel (or challah roll), giving you a chewy, slightly toasted foundation to hold it all together. If you want a sandwich that’s more than just basic turkey or bacon something with a little more depth and balance. TBC lands somewhere between a classic deli-style sandwich and a comforting breakfast bagel. It’s straightforward but flavorful, and perfect if you want that familiar sandwich vibe done with care and a bit of flavor-layering.
+
+                </p>
+            </div>
+            <div class="col-lg-4 text-center text-lg-end">
+                <img src="images/tbc.jpg" alt="TBC sandwich" class="img-fluid cookie-img">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-5 bg-dark">
+    <div class="container px-4">
+        <p class="m-0 text-center text-white">&copy; Ashley Murias 2025</p>
+    </div>
+</footer>
+
+<!-- Image Modal -->
+<div class="modal fade" id="imageModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-dark">
+            <div class="modal-body p-0">
+                <img id="modalImage" src="images/placeholder.png" class="w-100" alt="Enlarged gallery image">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+<!-- Custom Scripts -->
+<script src="js/scripts.js"></script>
+
+<script>
+document.addEventListener("click", function(e) {
+    if (e.target.classList.contains("gallery-image")) {
+        const imgSrc = e.target.getAttribute("data-bs-image");
+        document.getElementById("modalImage").src = imgSrc;
+    }
+});
+</script>
+
+</body>
+</html>
